@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Text;
@@ -16,7 +16,8 @@ namespace SydneyHotel
             public double totalPrice { get; set; }
 
         }
-        // calulation of room services
+        // calculation of room services
+        // Week 6 GitHub activity
         //Pujan Budathoki
         static double Price(int night, string isRoomService)
         {
